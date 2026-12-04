@@ -1,0 +1,193 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "eu.europa.ec.eudi",
+    "module": "eudi-lib-jvm-openid4vci-kt",
+    "version": "0.16.1-grnet.1",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.8.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "com.nimbusds",
+          "module": "oauth2-oidc-sdk",
+          "version": {
+            "requires": "11.37"
+          }
+        },
+        {
+          "group": "io.ktor",
+          "module": "ktor-client-core",
+          "version": {
+            "requires": "3.6.0"
+          }
+        },
+        {
+          "group": "io.ktor",
+          "module": "ktor-client-content-negotiation",
+          "version": {
+            "requires": "3.6.0"
+          }
+        },
+        {
+          "group": "io.ktor",
+          "module": "ktor-client-serialization",
+          "version": {
+            "requires": "3.6.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-serialization-json",
+          "version": {
+            "requires": "1.11.0"
+          }
+        },
+        {
+          "group": "io.ktor",
+          "module": "ktor-serialization-kotlinx-json",
+          "version": {
+            "requires": "3.6.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.20"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "eudi-lib-jvm-openid4vci-kt-0.16.1-grnet.1.jar",
+          "url": "eudi-lib-jvm-openid4vci-kt-0.16.1-grnet.1.jar",
+          "size": 1461531,
+          "sha512": "810cdb62c391d1a0cdc7dc410bf0772135c19264aa08f68c5314afe3f747cb5b13e5fce4debd851c0c3e782fe07adac465e42a8647c791df48d36006d00d2ea7",
+          "sha256": "0819d313c9179c4347c41d97f32ca12fb914ac53679291398df173c2025a8bb0",
+          "sha1": "9de422e0b9e571d3dbb413e8aa21ff20d7056427",
+          "md5": "bf736ab913f46bb7dc717efa82b167e4"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "com.eygraber",
+          "module": "uri-kmp",
+          "version": {
+            "requires": "0.0.21"
+          }
+        },
+        {
+          "group": "com.nimbusds",
+          "module": "oauth2-oidc-sdk",
+          "version": {
+            "requires": "11.37"
+          }
+        },
+        {
+          "group": "io.ktor",
+          "module": "ktor-client-core",
+          "version": {
+            "requires": "3.6.0"
+          }
+        },
+        {
+          "group": "io.ktor",
+          "module": "ktor-client-content-negotiation",
+          "version": {
+            "requires": "3.6.0"
+          }
+        },
+        {
+          "group": "io.ktor",
+          "module": "ktor-client-serialization",
+          "version": {
+            "requires": "3.6.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-serialization-json",
+          "version": {
+            "requires": "1.11.0"
+          }
+        },
+        {
+          "group": "io.ktor",
+          "module": "ktor-serialization-kotlinx-json",
+          "version": {
+            "requires": "3.6.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.20"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "eudi-lib-jvm-openid4vci-kt-0.16.1-grnet.1.jar",
+          "url": "eudi-lib-jvm-openid4vci-kt-0.16.1-grnet.1.jar",
+          "size": 1461531,
+          "sha512": "810cdb62c391d1a0cdc7dc410bf0772135c19264aa08f68c5314afe3f747cb5b13e5fce4debd851c0c3e782fe07adac465e42a8647c791df48d36006d00d2ea7",
+          "sha256": "0819d313c9179c4347c41d97f32ca12fb914ac53679291398df173c2025a8bb0",
+          "sha1": "9de422e0b9e571d3dbb413e8aa21ff20d7056427",
+          "md5": "bf736ab913f46bb7dc717efa82b167e4"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "eudi-lib-jvm-openid4vci-kt-0.16.1-grnet.1-sources.jar",
+          "url": "eudi-lib-jvm-openid4vci-kt-0.16.1-grnet.1-sources.jar",
+          "size": 122290,
+          "sha512": "f41c78a00303658f024c54854b01b7ebaf6ffd97a4fddbfac08d57b2de9f5e3002209893f39f6f45693d165c1b4c7dad383671816255f6c26e8a015e0bf547be",
+          "sha256": "5205858d8ac718ec5a8e7e0ebed267f0638ea2ca0425e0c967da5b94c3aa59fa",
+          "sha1": "c955bbf6ca516c1a08683eb2758757bffdee6cc1",
+          "md5": "31e1cca458a27ab4f763d1c1f8f5b8c8"
+        }
+      ]
+    }
+  ]
+}
