@@ -11,11 +11,12 @@ Upstream's own README is [at the root](../README.md).
 | --- | --- |
 | `grnet` | upstream's release it is based on, plus the changes below; releases are tagged here |
 | `main` | an earlier sync with upstream `main`, unchanged |
+| `gh-pages` | the Maven repository the releases are published to (see Releases); written by the release workflow, not by hand |
 | `v0.9.3-SNAPSHOT`, `v0.9.3-SNAPSHOT1` | earlier experiments, kept for reference |
 
 ## What differs from upstream
 
-`grnet` is upstream `v0.16.0` (from `0.16.0-grnet.1`; `v0.14.1` before) with
+`grnet` is upstream `v0.16.1` (from `0.16.1-grnet.1`; `v0.16.0` and `v0.14.1` before) with
 its own version number, a release workflow, and this change:
 
 - **The credential response's `display` array is passed through**
@@ -30,7 +31,7 @@ its own version number, a release workflow, and this change:
 
 ## Versions
 
-Versions look like `<upstream version>-grnet.<N>`, e.g. `0.16.0-grnet.1`: the
+Versions look like `<upstream version>-grnet.<N>`, e.g. `0.16.1-grnet.1`: the
 upstream release the build is based on, then GRNET's release counter on that
 base. A published version is never replaced, so every change, however small,
 gets a new `N`. After a rebase onto a new upstream release, `N` starts again
@@ -50,8 +51,8 @@ Central requirement and the keys are upstream's.
 
 To release, set `version`, commit, and push a matching tag:
 
-    git tag v0.16.0-grnet.1
-    git push origin v0.16.0-grnet.1
+    git tag v0.16.1-grnet.1
+    git push origin v0.16.1-grnet.1
 
 `.github/workflows/grnet-release.yml` checks that the tag matches `version`,
 refuses a version that is already published, builds, and adds the version to
